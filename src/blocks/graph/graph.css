@@ -1,0 +1,95 @@
+.graph {
+  padding: 20px;
+}
+
+.graph__title {
+  margin: 0 0 14px;
+  font-size: 17px;
+  line-height: 1.3;
+}
+
+.graph__svg {
+  display: block;
+  width: 100%;
+  min-height: 280px;
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  background: var(--surface-soft);
+  cursor: grab;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.graph__svg--panning {
+  cursor: grabbing;
+}
+
+.graph__background {
+  fill: transparent;
+}
+
+.graph__viewport {
+  transition: transform 0.16s ease-out;
+  transform-box: fill-box;
+}
+
+.graph__edge {
+  stroke: var(--accent);
+  stroke-linecap: round;
+  stroke-width: 2;
+  opacity: 0.68;
+}
+
+.graph__edge--muted {
+  opacity: 0.18;
+}
+
+.graph__arrow {
+  fill: var(--accent);
+}
+
+.graph__node {
+  cursor: default;
+  transition: opacity 0.2s ease;
+}
+
+.graph__node--muted {
+  opacity: 0.28;
+}
+
+.graph__node-circle {
+  fill: var(--surface);
+  stroke: var(--accent);
+  stroke-width: 2;
+  filter: drop-shadow(0 6px 10px rgb(23 32 51 / 12%));
+}
+
+.graph__node--active .graph__node-circle {
+  fill: var(--accent-soft);
+  stroke: var(--accent-strong);
+  stroke-width: 3;
+}
+
+.graph__node-label {
+  fill: var(--text);
+  font-size: 12px;
+  font-weight: 750;
+  pointer-events: none;
+  user-select: none;
+}
+
+.graph__node--active .graph__node-label {
+  fill: var(--accent-strong);
+}
+
+.graph__empty,
+.graph__stats {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.graph__stats {
+  margin-top: 12px;
+}

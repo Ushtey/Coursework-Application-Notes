@@ -1,0 +1,116 @@
+.header {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(420px, 840px);
+  gap: 20px;
+  align-items: center;
+  min-height: 72px;
+  padding: 14px max(20px, calc((100vw - 1220px) / 2));
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.header__brand {
+  display: grid;
+  gap: 3px;
+}
+
+.header__title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.header__subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.header__controls {
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) 140px 82px auto auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.header__search,
+.header__select {
+  width: 100%;
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--text);
+  background: var(--surface);
+  outline: none;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.header__search:focus,
+.header__select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgb(37 99 235 / 14%);
+}
+
+.header__button,
+.header__ghost-button {
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    transform 0.18s ease;
+}
+
+.header__button {
+  border: 0;
+  color: #ffffff;
+  background: var(--accent);
+}
+
+.header__button:hover {
+  background: var(--accent-strong);
+  transform: translateY(-1px);
+}
+
+.header__ghost-button {
+  border: 1px solid var(--line);
+  color: var(--text);
+  background: var(--surface-soft);
+}
+
+.header__ghost-button:hover {
+  border-color: var(--accent);
+}
+
+.header__api {
+  display: inline-grid;
+  place-items: center;
+  min-height: 32px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  background: var(--surface-soft);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.header__api--synced {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 30%, var(--line));
+  background: var(--accent-soft);
+}
+
+.header__api--error {
+  color: var(--danger);
+  border-color: color-mix(in srgb, var(--danger) 35%, var(--line));
+  background: var(--danger-soft);
+}

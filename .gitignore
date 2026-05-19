@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.docx
+*.png
+*.py
+.DS_Store
+Thumbs.db

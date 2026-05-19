@@ -1,0 +1,9 @@
+@import '../blocks/page/page.css';
+@import '../blocks/app/app.css';
+@import '../blocks/header/header.css';
+@import '../blocks/sidebar/sidebar.css';
+@import '../blocks/note-card/note-card.css';
+@import '../blocks/workspace/workspace.css';
+@import '../blocks/related-notes/related-notes.css';
+@import '../blocks/graph/graph.css';
+@import '../blocks/responsive/responsive.css';

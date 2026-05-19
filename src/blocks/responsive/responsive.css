@@ -1,0 +1,41 @@
+@media (max-width: 900px) {
+  .header {
+    grid-template-columns: 1fr;
+  }
+
+  .header__controls {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .app__layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .app__layout {
+    width: min(100% - 24px, 1220px);
+    padding: 14px 0 22px;
+  }
+
+  .header {
+    padding: 14px;
+  }
+
+  .header__controls,
+  .related-notes__form,
+  .related-notes__row,
+  .workspace__header {
+    grid-template-columns: 1fr;
+  }
+
+  .workspace__header {
+    display: grid;
+  }
+
+  .workspace__delete,
+  .related-notes__button,
+  .related-notes__remove {
+    width: 100%;
+  }
+}
